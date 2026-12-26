@@ -1,6 +1,8 @@
 <a href="https://cargoscope.io/ai-apps"><img alt="CargoScope" src="assets/cargoscope.png" width="72" height="72"></a>
 
-# CargoScope MCP server
+# Connect to the CargoScope MCP server
+
+CargoScope is a proprietary hosted service. This public guide contains setup instructions, demo images and registry files. The server source code stays private.
 
 **Which containers need a trucker before their last free day?**
 
@@ -61,8 +63,6 @@ Ask for the [containers on a bill of lading](https://cargoscope.io/bill-of-ladin
 | Sign-in | OAuth with PKCE |
 | Registry manifest | [server.json](server.json) |
 | Publisher | [CargoScope LLC](https://cargoscope.io/) |
-
-This repository contains the public setup guide, sample screenshots and discovery metadata for CargoScope’s hosted service.
 
 [Support](https://cargoscope.io/support) · [Privacy](https://cargoscope.io/privacy) · [Terms](https://cargoscope.io/terms)
 
