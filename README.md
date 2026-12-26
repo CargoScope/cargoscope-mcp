@@ -22,6 +22,8 @@ Sign in to CargoScope and approve the connection. Start a new chat and ask **“
 
 CargoScope hosts the server. You don’t need a local install or an API key. Sign-in is limited to **ChatGPT, Claude and Gemini**. Check the [setup guide](https://cargoscope.io/ai-apps) for account, plan and region requirements.
 
+Explore other MCP servers on [ToolIndex](https://toolindex.org/).
+
 ## From the morning check to pickup
 
 ### Flag the shipments that need a call
