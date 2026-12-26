@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.CargoScope/cargoscope",
+  "title": "CargoScope",
+  "description": "Track ocean containers, ETAs and pickup deadlines in ChatGPT, Claude and Gemini.",
+  "version": "1.0.0",
+  "websiteUrl": "https://cargoscope.io/ai-apps",
+  "repository": {
+    "url": "https://github.com/CargoScope/cargoscope-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://cargoscope.io/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.cargoscope.io/mcp"
+    }
+  ]
+}
